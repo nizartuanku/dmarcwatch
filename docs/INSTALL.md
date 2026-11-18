@@ -50,7 +50,7 @@ sudo systemctl enable --now dmarcwatch
 
 ## 3. Activate a license (Pro/Team builds)
 
-Paste your key (`SNTL1-…`) into the License box at the bottom of the dashboard.
+Paste your key (`HXW1-…`, or `SNTL1-…` for keys issued before November 2026) into the License box at the bottom of the dashboard.
 Activation is instant and validates offline — no phone-home. The free build
 from GitHub has no activation; use the delivered licensed binary with your key.
 

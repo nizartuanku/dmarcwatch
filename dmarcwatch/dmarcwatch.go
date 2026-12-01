@@ -94,7 +94,7 @@ func (c *Collector) Describe() core.ModuleInfo {
 	return core.ModuleInfo{
 		ID:              ModuleID,
 		Name:            "DmarcWatch",
-		Version:         "0.1.4",
+		Version:         "0.1.5",
 		TargetKind:      "maildomain",
 		DefaultInterval: 6 * time.Hour,
 		ResolveAfter:    1,

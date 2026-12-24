@@ -97,6 +97,8 @@ with the rest of your logs.
 | Channels | webhook, syslog | + email, Slack, Telegram | + PagerDuty, Teams |
 | On-demand rescan | — | ✓ | ✓ |
 
+**Email, Slack, Telegram, PagerDuty and MS Teams are not available.** No current DmarcWatch build, free or paid, has a setting for them: every edition sends alerts by webhook and syslog, plus the SIEM export. Do not buy Pro or Team for those channels today.
+
 This open-source build is the permanent free edition — it has **no license
 activation**. Pro and Team builds are delivered separately:
 https://whop.com/nizar-tuanku/dmarcwatch?utm_source=github

@@ -191,6 +191,7 @@ Environment equivalents: `DMARCWATCH_AI_ASSIST_URL`, `DMARCWATCH_AI_ASSIST_KEY_F
 - Thresholds (spoofing volume, readiness at 98%) are fixed in v0.
 - Analysis windows are 7/30 days; retention beyond the tier's horizon is
   pruned.
+- **Removing a domain leaves its open findings behind in this release.** Nothing scans the domain any more, so they cannot resolve on their own: they stay open and keep counting in the dashboard, also after a restart. Press **Suppress** on each of them, before or after you remove the domain.
 
 ## License
 

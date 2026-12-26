@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Documentation
+- Docs: Honest limits in the README now says that removing a domain leaves its open findings behind, and how to clear them.
 - Docs: the README says plainly that the email, Slack, Telegram, PagerDuty and MS Teams channels in the edition table are not in any current build. Webhook, syslog and the SIEM export are.
 - `docs/CONCEPTS.md`: the download commands now point at the `v0.1.5` release tag instead of `releases/latest`. A versioned file name behind `latest` returns 404 as soon as the next release ships; the pinned link and its `SHA256SUMS` keep working.
 
